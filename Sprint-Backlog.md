@@ -5,3 +5,5 @@ User Story: As a ________ i need _________ to do/because __________.
 User Story #1: As a teenager i need to change the circle object to an image to make the game more appealing to the target audience.
 
 User Story#2 As a teenager I need a complicated objective to complete to be more intrigued by the game and play it more than a few times.
+
+User Story#3: As a teenager i need to a weapon so I can commit violent acts!
