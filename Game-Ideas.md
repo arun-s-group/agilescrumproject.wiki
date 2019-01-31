@@ -12,7 +12,7 @@ Badguys
 
 Menu
 - Have a menu screen
-- Have a game tutorial
+- Have a game tutorial involving basic controls, general info and types of badguys 
 - have a multiplayer and single player option
 - if multiplayer maybe a normal levels and option of versus
 - versus can be who has more kills
