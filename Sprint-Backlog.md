@@ -12,4 +12,6 @@ User Story#4: As a teenager, I need good graphics and smooth movements to enjoy 
 
 User story#5: As a teenager, I need different colours to stay interested in the game
 
-User Story#6: As a teenager, I need movement because I want action!
+User Story#6: As a teenager, I need objects and bad guys to shoot at because so I can kill people.
+
+User Story#7: As a teenager, I need multiplayer so I can play with my friends. 
