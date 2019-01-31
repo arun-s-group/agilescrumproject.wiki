@@ -23,7 +23,3 @@ Game Modes
 - Multiplayer - can play levels or versus
 - Versus in multiplayer - who has more kills at the end
 - Boss level - have minions come from the boss but make them vary in shape and can do more damage - have more health
-
-
-
-
