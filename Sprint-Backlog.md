@@ -2,10 +2,14 @@ User stories for your 3 scrum sprint.
 
 User Story: As a ________ i need _________ to do/because __________.
 
-User Story #1: As a teenager i need to change the circle object to an image to make the game more appealing to the target audience.
+User Story #1: As a teenager, I need to change the circle object to an image to make the game more appealing to the target audience.
 
 User Story#2 As a teenager I need a complicated objective to complete to be more intrigued by the game and play it more than a few times.
 
-User Story#3: As a teenager i need to a weapon so I can commit violent acts!
+User Story#3: As a teenager, I need to a weapon so I can commit violent acts!
 
-User Story#4: As a teenager I need good graphics and smooth movements to enjoy the game
+User Story#4: As a teenager, I need good graphics and smooth movements to enjoy the game
+
+User story#5: As a teenager, I need different colours to stay interested in the game
+
+User Story#6: As a teenager, I need movement because I want action!
