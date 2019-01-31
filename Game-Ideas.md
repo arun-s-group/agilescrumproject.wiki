@@ -17,3 +17,10 @@ Menu
 - if multiplayer maybe a normal levels and option of versus
 - versus can be who has more kills
 
+Scoring System
+ - Gain skill points from doing damage/killing a certain amount of bad guys 
+ - Have a hotbar to show amount of skill points and available upgrades
+ - keep count of amount of kills and skill points
+
+
+
