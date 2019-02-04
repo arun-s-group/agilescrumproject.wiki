@@ -53,3 +53,4 @@ Cole - Present
 - Updated User Stories on Wiki
 - Started Presentation  
 - Tested Game 
+- Searched for inspiration
