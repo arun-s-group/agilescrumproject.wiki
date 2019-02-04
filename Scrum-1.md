@@ -10,9 +10,9 @@ Peter - Present
 
 **Stand up meeting**
 - What we wanted in the game
-- long term goals for the game 
+- Long term goals for the game 
 - Assigned goals to reach at the end of the class as a group and as individuals
-- assigned roles 
+- Assigned Roles 
 
 **Roles**
 
@@ -38,11 +38,11 @@ Cole - Coder
 - Worked on user stories
 - Came up with future game ideas 
 - Searched the web for ideas
-- created the baseline code of the Goodguys
+- Created the baseline code of the Goodguys
 
 **Peter**
-- worked on user stories
-- came up with game ideas 
-- started slideshow
+- Worked on user stories
+- Came up with game ideas 
+- Started slideshow
 - Searched for inspiration on the web
 
