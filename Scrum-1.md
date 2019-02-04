@@ -1,4 +1,6 @@
-**Attendance**
+# **Scrum 1**
+
+## **Attendance**
 
 Arun - Present
 
@@ -8,13 +10,13 @@ Scott - Present
 
 Peter - Present
 
-**Stand up meeting**
+## **Stand up meeting**
 - What we wanted in the game
 - Long term goals for the game 
 - Assigned goals to reach at the end of the class as a group and as individuals
 - Assigned Roles 
 
-**Roles**
+## **Roles**
 
 Peter - Product Owner
 
@@ -24,10 +26,26 @@ Arun - Scrum Master
 
 Cole - Coder 
 
+## **Goals**
+
+**Arun and Cole**
+- Design borders
+- Create Good guy
+- Have projectiles
+
+**Peter and Scott** 
+- Start Presentation
+- Start Slideshow
+- Upload and Add Sprint Backlog
+- Enter Data for Scrum 1
+
+## **Who Did What?**
+
 **Arun**
 - Started designing code
 - Created borders
 - Shooting, projectiles
+
 
 **Cole**
 - Started designing code
@@ -41,8 +59,8 @@ Cole - Coder
 - Created the baseline code of the Goodguys
 
 **Peter**
-- Worked on user stories
+- Worked on user stories and Scrum 1
 - Came up with game ideas 
-- Started slideshow
+- Started slideshow and Presentation
 - Searched for inspiration on the web
 
