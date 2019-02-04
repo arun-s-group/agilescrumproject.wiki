@@ -1,4 +1,4 @@
-**# Scrum 2**
+# **Scrum 2**
 
 ## **Attendance**
 
@@ -23,8 +23,33 @@ Cole - Present
 
 ### Scott
 - Test Game and give feedback on ways to improve the game and what is good now
+- Start the presentation
+- Search for more ideas to improve the game 
+
+### Arun
+- Create and Upgrade Badguys
+- Add stats and kills
+- Add levels 
+
+### Cole 
+- Create a shop where you can upgrade the good guy
+- Change and update shapes and images 
 
 ## ** What We Did**
 
 ### Arun 
+- Created Badguy constructor, lists and spawn
+- 
 
+### Cole
+- 
+
+### Peter
+- Progressed on Slideshow
+- Started Presentation Script
+- Updated Wiki Scrums
+
+### Scott
+- Updated User Stories on Wiki
+- Started Presentation  
+- Tested Game 
