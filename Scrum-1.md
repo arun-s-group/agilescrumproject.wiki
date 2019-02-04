@@ -1,8 +1,11 @@
 **Attendance**
 
 Arun - Present
+
 Cole - Present
+
 Scott - Present
+
 Peter - Present
 
 **Stand up meeting**
@@ -14,8 +17,11 @@ Peter - Present
 **Roles**
 
 Peter - Product Owner
+
 Scott - Product Designer
+
 Arun - Scrum Master
+
 Cole - Coder 
 
 **Arun**
