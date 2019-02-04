@@ -14,4 +14,4 @@ User story#5: As a teenager, I need different colours to stay interested in the 
 
 User Story#6: As a teenager, I need objects and bad guys to shoot at because so I can kill people.
 
-User Story#7: As a teenager, I need multiplayer so I can play with my friends. 
+User Story#7: As a teenager, I need a multiplayer mode so I can play with my friends. 
