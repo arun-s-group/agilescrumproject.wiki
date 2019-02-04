@@ -1,4 +1,5 @@
 **Attendance**
+
 Arun - Present
 Cole - Present
 Scott - Present
@@ -11,6 +12,7 @@ Peter - Present
 - assigned roles 
 
 **Roles**
+
 Peter - Product Owner
 Scott - Product Designer
 Arun - Scrum Master
