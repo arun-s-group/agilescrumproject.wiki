@@ -35,7 +35,7 @@ Cole - Present
 - Create a shop where you can upgrade the good guy
 - Change and update shapes and images 
 
-**### What We Did**
+## **What We Did**
 
 ### Arun 
 - Created Badguy constructor, lists and spawn
