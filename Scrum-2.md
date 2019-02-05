@@ -10,6 +10,16 @@ Scott - Present
 
 Cole - Present
 
+## **Review of Progress**
+
+- Created Borders
+
+- Made projectiles
+
+- Completed User Stories
+
+- Slideshow and Presentation well on their way
+
 ## **Stand up Meeting**
 - Found out where we are and how everybody is progressing
 - Assigned goals for the end of the class
