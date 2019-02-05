@@ -60,7 +60,6 @@ Cole - Present
 - Updated Wiki Scrums
 
 ### Scott
-- Updated User Stories on Wiki
 - Started Presentation  
 - Tested Game 
 - Searched for inspiration
