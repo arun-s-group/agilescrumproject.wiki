@@ -66,5 +66,5 @@ Cole - Coder
 
 ## **Burndown Chart**
 
-![Scrum 1 Burndown Chart](file:///Users/peter.copetti/Desktop/Scrum1.png)
+![Scrum 1 Burndown Chart](https://user-images.githubusercontent.com/45665731/52294380-2dd71d00-2947-11e9-83f8-3e3957b9a3a4.png).
 
