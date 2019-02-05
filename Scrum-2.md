@@ -54,3 +54,7 @@ Cole - Present
 - Started Presentation  
 - Tested Game 
 - Searched for inspiration
+
+## Burndown Chart
+
+![Sprint Burndown](Sprintplanning.png).
