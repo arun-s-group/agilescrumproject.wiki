@@ -57,4 +57,4 @@ Cole - Present
 
 ## Burndown Chart
 
-![Sprint Burndown](Sprintplanning.png).
+![Scrum 2 Burndown](Scrum2.png).
