@@ -24,6 +24,11 @@ Cole - Present
 - Found out where we are and how everybody is progressing
 - Assigned goals for the end of the class
 
+## **Blocking Issues**
+
+
+
+
 ## **Goals For The Day**
 
 ### Peter
