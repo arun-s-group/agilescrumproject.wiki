@@ -31,5 +31,12 @@ User Story#7: As a teenager, I need a multiplayer mode so I can play with my fri
 User Story#8: As an experienced video game player, I need cosmetics to earn to feel a sense of accomplishment and compete with other players
 
 
+## **Burndown Chart**
+
+![Burndown Chart](https://user-images.githubusercontent.com/45665731/52294591-b9e94480-2947-11e9-892a-5e702ae75a58.png)
+
+
+
+
 
 
