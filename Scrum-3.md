@@ -27,6 +27,9 @@ Cole -
 
 
 
+## **Blocking Issues**
+
+
 
 ## **Goals For The Day**
 
