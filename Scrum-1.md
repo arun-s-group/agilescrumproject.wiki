@@ -66,5 +66,5 @@ Cole - Coder
 
 ## **Burndown Chart**
 
-![Scrum 1 Burndown](Scrum1.png).
+![Scrum 1 Burndown Chart](Scrum1.png)
 
