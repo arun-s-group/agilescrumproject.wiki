@@ -24,6 +24,8 @@ Cole - Present
 - Found out where we are and how everybody is progressing
 - Assigned goals for the end of the class
 
+![Stand up meeting](https://user-images.githubusercontent.com/45665731/52294681-edc46a00-2947-11e9-8cfb-27b2404ddb89.jpg)
+
 ## **Blocking Issues**
 
 
