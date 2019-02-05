@@ -64,3 +64,7 @@ Cole - Coder
 - Started slideshow and Presentation
 - Searched for inspiration on the web
 
+## **Burndown Chart**
+
+![Scrum 1 Burndown](Scrum1.png).
+
