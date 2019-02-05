@@ -33,6 +33,6 @@ User Story#8: As an experienced video game player, I need cosmetics to earn to f
 
 ## **Burndown Chart**
 
-![Sprint Planning Burndown](sprintplanning.png).
+![Sprint Planning Burndown](https://user-images.githubusercontent.com/45665731/52294253-d20c9400-2946-11e9-92fb-51a142ff7890.png).
 
 
