@@ -75,6 +75,8 @@ Cole - Present
 
 - Started Website Design
 
+- Worked on presentation
+
 
 ### Cole
 
