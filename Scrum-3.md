@@ -4,11 +4,11 @@
 
 Peter - Present
 
-Scott - 
+Scott - Present
 
-Arun - 
+Arun - Present
 
-Cole - 
+Cole - Present
 
 
 ## **Review of Progress**
@@ -27,20 +27,63 @@ Cole -
 
 
 
+![Stand Up Metting Scrum 3](https://user-images.githubusercontent.com/45665731/52367591-70b5f500-2a1a-11e9-8585-53a0d4a8f1b4.jpg)
+
 ## **Blocking Issues**
 
 
 
 ## **Goals For The Day**
 
+### Peter 
 
+- Have Wiki's Scrum 1,2,3 and sprint planning complete and updated
+
+- Work on Presentation
+
+- Work on Sprint Review and Sprint Retrospective
+
+### Scott
+
+- Design Website
+
+### Cole
+
+- Create a shop
+
+- Work on CSS
+
+### Arun
+
+- Type of Badguys
+
+- Levels
 
 
 ## **What We Did**
 
+### Peter 
+
+- Completed Wiki's Scrum 1,2,3 and sprint planning
+
+- Worked on Presentation
+
+-  Started Sprint Review and Sprint Retrospective Wiki Pages
+
+### Scott
+
+- Started Website Design
 
 
+### Cole
 
-## **Burndown Chart**
+- Worked and upgraded CSS
 
-![Scrum 3 Burndown](Scrum3.png).
+- Created a Shop
+
+### Arun
+
+- Made different types of Badgyys
+
+- Created Levels
+
