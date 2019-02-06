@@ -24,10 +24,11 @@ Cole - Present
 
 ## **Stand Up Meeting**
 
-
+![dscf9276](https://user-images.githubusercontent.com/45665731/52368447-68f75000-2a1c-11e9-8356-b6047c982eb7.JPG)
 
 
 ![Stand Up Metting Scrum 3](https://user-images.githubusercontent.com/45665731/52367591-70b5f500-2a1a-11e9-8585-53a0d4a8f1b4.jpg)
+
 
 ## **Blocking Issues**
 
@@ -83,7 +84,7 @@ Cole - Present
 
 ### Arun
 
-- Made different types of Badgyys
+- Made different types of Badguys
 
 - Created Levels
 
