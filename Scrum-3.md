@@ -32,6 +32,10 @@ Cole - Present
 
 ## **Blocking Issues**
 
+- Scoreboard keeps flashing
+
+- Keeping score
+
 
 
 ## **Goals For The Day**
