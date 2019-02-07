@@ -21,56 +21,78 @@ Cole - Present
 - Slideshow and Presentation well on their way
 
 ## **Stand up Meeting**
+
 - Found out where we are and how everybody is progressing
+
 - Assigned goals for the end of the class
 
 ![Stand up meeting](https://user-images.githubusercontent.com/45665731/52294681-edc46a00-2947-11e9-8cfb-27b2404ddb89.jpg)
 
 ## **Blocking Issues**
 
-
+- Badguys movement and drawing
 
 
 ## **Goals For The Day**
 
 ### Peter
+
 - Add Scrum 1 and 2 to Wiki
+
 - Start Presentation
+
 - Continue on Slideshow
 
 ### Scott
+
 - Test Game and give feedback on ways to improve the game and what is good now
+
 - Start the presentation
+
 - Search for more ideas to improve the game 
 
 ### Arun
 - Create and Upgrade Badguys
+
 - Add stats and kills
+
 - Add levels 
 
 ### Cole 
+
 - Create a shop where you can upgrade the good guy
+
 - Change and update shapes and images 
 
 ## **What We Did**
 
 ### Arun 
+
 - Created Badguy constructor, lists and spawn
-- 
+
+- changed shapes and colours 
+
+- added stats and a scoreboard
 
 ### Cole
-- 
+- added a shop
+
+- changed shapes and colours 
 
 ### Peter
+
 - Progressed on Slideshow
+
 - Started Presentation Script
+
 - Updated Wiki Scrums
 
 ### Scott
+
 - Started Presentation  
+
 - Tested Game 
+
 - Searched for inspiration
 
-## Burndown Chart
 
-![Scrum 2 Burndown](Scrum2.png).
