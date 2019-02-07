@@ -16,6 +16,8 @@ Peter - Present
 - Assigned goals to reach at the end of the class as a group and as individuals
 - Assigned Roles 
 
+![Scrum 1 photo](https://user-images.githubusercontent.com/45665731/52442071-46366b80-2af0-11e9-8242-3ff2a629e623.jpg)
+
 ## **Roles**
 
 Peter - Product Owner
