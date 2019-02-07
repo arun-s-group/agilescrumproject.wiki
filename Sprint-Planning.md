@@ -26,7 +26,7 @@ User story#5: As a teenager, I need different colours to stay interested in the 
 
 User Story#6: As a teenager, I need objects and bad guys to shoot at because so I can kill people.
 
-User Story#8: As an experienced video game player, I need cosmetics to earn to feel a sense of accomplishment and compete with other players
+User Story#7: As an experienced video game player, I need cosmetics to earn to feel a sense of accomplishment and compete with other players
 
 
 ## **Burndown Chart**
