@@ -63,11 +63,12 @@ Cole - Present
 
 ### Arun
 
-- Type of Badguys 
+- Creates types of Badguys 
 - Fix falling glitch with Badguys
 - Complete scoring and points systems
-- Levels
-- Background of game to make more appealing
+- Add Levels/Waves
+- Change background of game to make more appealing
+- Add audio
 
 
 ## **What We Did**
@@ -90,12 +91,13 @@ Cole - Present
 - Website development for group
 - Got image of cannon working with correct and on point mouse listener
 - Created a Shop using points system that works on screen
-- Made sure game was not to hard and not to easy.(with Arun)
+- Made sure game was not too hard and not too easy(with Arun)
 
 ### Arun
 
-- Made different types of Badguys
-- Fixed shop and canvas position to make everything look nice
+- Made different types/strengths of Badguys (no longer bugged)
+- Fixed shop, text, and canvas position to make everything look aesthetically pleasing
 - Completed scoring and points systems
-- Completed increasingly harder Levels
+- Incorporated audio and better visuals into game
+- Added numbers to badguys to show their level
 
