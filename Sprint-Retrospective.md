@@ -27,7 +27,9 @@
 
 - Lags
 
-- Website
+- Where the scoring system is. On the canvas instead of off to the side.
+
+- A pause in the game to give the player time to buy upgrades so that it looks nicer.
 
 
 ## **What We Would Remove**
