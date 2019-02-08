@@ -53,7 +53,7 @@ Cole - Present
 
 ### Cole
 
-- Create a shop/upgrades for Goodguy(with Arun)
+- Finish shop/upgrades for Goodguy(with Arun)
 - Work on website for our Organization
 - Work on Fixing small glitches in mouse listener code
 
