@@ -30,7 +30,7 @@ Cole - Present
 
 ## **Blocking Issues**
 
-- Badguys movement and drawing
+- Badguys would not draw or move down the screen, blocking progression towards details such scoring system
 
 
 ## **Goals For The Day**
