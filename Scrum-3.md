@@ -43,26 +43,27 @@ Cole - Present
 ### Peter 
 
 - Have Wiki's Scrum 1,2,3 and sprint planning complete and updated
-
-- Work on Presentation
-
+- Finish up Presentation
 - Work on Sprint Review and Sprint Retrospective
 
 ### Scott
 
-- Design Website
+- Finish up presentation and help with wiki
+- Final touches to add to our game/Ideas
 
 ### Cole
 
-- Create a shop
-
-- Work on CSS
+- Create a shop/upgrades for Goodguy(with Arun)
+- Work on website for our Organization
+- Work on Fixing small glitches in mouse listener code
 
 ### Arun
 
-- Type of Badguys
-
+- Type of Badguys 
+- Fix falling glitch with Badguys
+- Complete scoring and points systems
 - Levels
+- Background of game to make more appealing
 
 
 ## **What We Did**
@@ -70,27 +71,25 @@ Cole - Present
 ### Peter 
 
 - Completed Wiki's Scrum 1,2,3 and sprint planning
-
 - Worked on Presentation
-
--  Started Sprint Review and Sprint Retrospective Wiki Pages
+- Started Sprint Review and Sprint Retrospective Wiki Pages
 
 ### Scott
 
-- Started Website Design
-
+- Started Website Design/what it should look like
 - Worked on presentation
+- Added shop ideas about what we can upgrade
 
 
 ### Cole
 
-- Worked and upgraded CSS
-
-- Created a Shop
+- Website development for group
+- Got image of cannon working with correct and on point mouse listener
+- Created a Shop using points system
 
 ### Arun
 
 - Made different types of Badguys
-
+- Created scoring and points systems
 - Created Levels
 
