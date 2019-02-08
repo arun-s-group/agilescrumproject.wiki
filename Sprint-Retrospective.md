@@ -23,7 +23,7 @@
 
 ## **What Can Be Better**
 
-- The movement could be smoother
+- The movements could be smoother
 
 - Lags when you move.
 
