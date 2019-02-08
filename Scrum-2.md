@@ -60,17 +60,17 @@ Cole - Present
 
 ### Cole 
 
-- Create a shop where you can upgrade the good guy
+- Create a buttons where you can upgrade the good guy
 
-- Change and update shapes and images such as avatar
+- Change and update shapes and images such as avatar to a cannon image
 
 ## **What We Did**
 
 ### Arun 
 
-- Created Badguy lists, move and spawn on intervals
+- Created Badguy lists, to move and spawn on intervals
 
-- changed shapes and colours 
+- changed shapes and colours of badguys
 
 - added scoring system and points (for upgrades) system
 
@@ -85,13 +85,13 @@ Cole - Present
 
 - Started Presentation Script
 
-- Updated Wiki Scrums
+- Updated Wiki for Scrum 1 and record Scrum 2 progress
 
 ### Scott
 
 - Started Presentation  
 
-- Tested Game 
+- Tested Game for Bugs
 
 - Searched for inspiration
 
