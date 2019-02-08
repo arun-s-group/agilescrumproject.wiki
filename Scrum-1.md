@@ -61,7 +61,7 @@ Cole - Coder
 - Searched the web for ideas
 
 **Peter**
-- Worked on user stories and Scrum 1 and began Scrum 2 wiki
+- Worked on user stories and Scrum 1 wiki
 - Came up with game ideas and themes
 - Started slideshow and Presentation
 - Searched for inspiration on the web
