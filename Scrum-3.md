@@ -85,11 +85,13 @@ Cole - Present
 
 - Website development for group
 - Got image of cannon working with correct and on point mouse listener
-- Created a Shop using points system
+- Created a Shop using points system that works on screen
+- Made sure game was not to hard and not to easy.(with Arun)
 
 ### Arun
 
 - Made different types of Badguys
-- Created scoring and points systems
-- Created Levels
+- Fixed shop and canvas position to make everything look nice
+- Completed scoring and points systems
+- Completed increasingly harder Levels
 
