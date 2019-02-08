@@ -54,30 +54,30 @@ Cole - Present
 ### Arun
 - Create and Upgrade Badguys
 
-- Add stats and kills
+- Add stats and skills
 
-- Add levels 
+- Add levels/waves 
 
 ### Cole 
 
 - Create a shop where you can upgrade the good guy
 
-- Change and update shapes and images 
+- Change and update shapes and images such as avatar
 
 ## **What We Did**
 
 ### Arun 
 
-- Created Badguy constructor, lists and spawn
+- Created Badguy lists, move and spawn on intervals
 
 - changed shapes and colours 
 
-- added stats and a scoreboard
+- added scoring system and points (for upgrades) system
 
 ### Cole
-- added a shop
+- added upgrade buttons
 
-- changed shapes and colours 
+- changed shapes/colour and changed avatar to cannon image
 
 ### Peter
 
