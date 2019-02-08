@@ -33,9 +33,10 @@ Cole - Coder
 **Arun and Cole**
 - Design borders
 - Create Good guy
-- Have projectiles
+- Have projectiles with mouse listener
 
 **Peter and Scott** 
+- Organization Name and Game theme
 - Start Presentation
 - Start Slideshow
 - Upload and Add Sprint Backlog
@@ -56,13 +57,12 @@ Cole - Coder
 
 **Scott**
 - Worked on user stories
-- Came up with future game ideas 
+- Came up with future game ideas and themes
 - Searched the web for ideas
-- Created the baseline code of the Goodguys
 
 **Peter**
 - Worked on user stories and Scrum 1
-- Came up with game ideas 
+- Came up with game ideas and themes
 - Started slideshow and Presentation
 - Searched for inspiration on the web
 
