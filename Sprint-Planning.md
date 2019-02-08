@@ -18,7 +18,7 @@ User Story #1: As a teenager, I need to change the circle object to an image to 
 
 User Story#2 As a teenager I need a complicated objective to complete to be more intrigued by the game and play it more than a few times.
 
-User Story#3: As a teenager, I need to a weapon(like a cannon _hint hint_) that i can control so I can commit violent acts!
+User Story#3: As a teenager, I need to a weapon or combat system to make the game exciting
 
 User Story#4: As a gamer, I need good graphics and smooth movements to enjoy the game
 
