@@ -14,7 +14,7 @@ Arun - Scrum Master
 
 ## **Sprint Backlog**
 
-User Story #1: As a teenager, I need to change the circle object to an image to make the game more appealing to the target audience.
+User Story #1: As a teenager, I need an interactive game/control system to keep me engaged.k
 
 User Story#2 As a teenager I need a complicated objective to complete to be more intrigued by the game and play it more than a few times.
 
@@ -26,7 +26,7 @@ User story#5: As a teenager, I need different colours to stay interested in the 
 
 User Story#6: As a teenager, I need objects and bad guys to shoot to make game more appealing and over all addicting and more fun to play.
 
-User Story#7: As an experienced video game player, I need cosmetics to earn to feel a sense of accomplishment and compete with other players
+User Story#7: As an experienced video game player, I need details such as sound or background create a typical gaming environment.
 
 User Story#8: As a very competitive person I need to have a scoring system so that i can compare my score with my peers.
 
