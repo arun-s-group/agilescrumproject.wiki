@@ -3,7 +3,7 @@
 
 ## **Demo Minimum Viable Product**
 
-Game link
+https://arun-s-group.github.io/agilescrumproject/
 
 ## **Humble Brags**
 
