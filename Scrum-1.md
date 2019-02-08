@@ -40,7 +40,7 @@ Cole - Coder
 - Start Presentation
 - Start Slideshow
 - Upload and Add Sprint Backlog
-- Enter Data for Scrum 1
+- Enter Data for Scrum 1 and record Scrum 2 progress
 
 ## **Who Did What?**
 
@@ -61,7 +61,7 @@ Cole - Coder
 - Searched the web for ideas
 
 **Peter**
-- Worked on user stories and Scrum 1
+- Worked on user stories and Scrum 1 and began Scrum 2 wiki
 - Came up with game ideas and themes
 - Started slideshow and Presentation
 - Searched for inspiration on the web
