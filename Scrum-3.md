@@ -13,13 +13,17 @@ Cole - Present
 
 ## **Review of Progress**
 
-- Have changed the Good guy to an image instead of a shape
+- Changed the Good guy to an image instead of a shape
 
-- Have created a Weapon and projectiles so the user can shoot objects
+- Added descending badguys of increasing difficulty
 
-- Objects and bad guy class and list have been created
+- Projectiles and rotation still smooth
 
 - Github Wiki is up to date with Sprint Planning, Scrum 1 and Scrum 2 completed
+
+- Scoring system implemented
+
+- Significant portion of the presentation completed
 
 
 ## **Stand Up Meeting**
