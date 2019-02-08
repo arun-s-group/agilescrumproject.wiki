@@ -47,7 +47,7 @@ Cole - Coder
 - Started designing code
 - Created borders
 - Shooting, projectiles
-
+- Mouse listener with angles between Goodguy and Mouse. For projectile direction.(Cole also helped with this)
 
 **Cole**
 - Started designing code
