@@ -3,33 +3,33 @@
 
 ## **What We Like About it**
 
-- Scoreboard and points system for upgrading
+- Scoreboard and points system for upgrading is intuitive and interesting
 
-- Different shapes of Badguys with different amounts of health and differentiating colors
+- Different badguys with different amounts of health and differentiating colours makes the game less repetitive.
 
-- Projectiles like cannon balls that shoot where the mouse is pointed
+- The cannonball-like projectiles that shoot where the mouse is pointed are cool and make the game dynamic
 
-- Cannon shape of the avatar
+- The user avatar being a cannon image instead of a simply shape is great because it makes the game feel more 'real' and part of the theme.
+
+- The over all theme of pirates and the background with the treasure chest and the pirate ship and the cannon is visually pleasing
 
 - The over all theme of pirates and the background with the treasure chest and the pirate ship and the cannon.
 
 
 
+
 ## **What Can Be Better**
 
-- The movements could be smoother
+- The movements could be smoother, where one can move on both x and y planes at the same times.
 
-- Lags when you move.
+- The drawn text sometimes flashes when the cannon is moving.
 
-- Where the scoring system is. On the canvas instead of off to the side.
+- A pause could be included in the game to give the player time to buy upgrades.
 
-- A pause in the game to give the player time to buy upgrades so that it looks nicer.
-
-- Although it would be hard to do the same thing with the Badguys where they are different colors with different amounts of health. Changing the Badguys to images that go along with the theme is something we might've changed.
-
+- Changing the badguys to images that they go along with the theme and are unique to their strength is something that would have made the gaming experience feel better overall.
 
 ## **What We Would Remove**
 
-- One thing that we could've adjusted is the arrows. They may be to large, thus taking away from the focus of the game
+- One thing that we could've removed is the arrows on the side. They may be taking away from the focus of the page, the game.
 
 - The warning sign. Although they do add to the game and show off what we can do it also adds to everything else thats going on. In the future if we were to add to our game and make it more complex that would be something that would take out.
