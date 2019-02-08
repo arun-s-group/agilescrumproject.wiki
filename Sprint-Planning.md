@@ -28,6 +28,8 @@ User Story#6: As a teenager, I need objects and bad guys to shoot to make game m
 
 User Story#7: As an experienced video game player, I need cosmetics to earn to feel a sense of accomplishment and compete with other players
 
+User Story#8: As a very competetive person I need to have a scoring system so that i can compare my score with my peers.
+
 
 ## **Burndown Chart**
 
